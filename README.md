@@ -10,7 +10,7 @@ Desenvolver softwares fortes, seguros e sob medida, que resolvem os problemas re
 - **Local:** Los Santos, Piripiri, PI - CEP 64260-000
 
 ## Equipe
-- **Marco Túlio** — CEO e Desenvolvedor Full Stack 
+- **Brian Italo** — CEO e Desenvolvedor Full Stack 
 - **Will Lan Dafoe** — Diretor de Tecnologia (CTO)
 - **Kevin Hash** — Analista de Segurança da Informação
 - **Lourival Campelo** — Designer UI/UX e Desenvolvedor Front-End

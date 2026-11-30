@@ -1,19 +1,22 @@
 /* src/styles/global.css */
 :root {
-  /* Paleta de Cores baseada no Logo */
-  --cor-primaria: #0d1520; /* Quase preto */
-  --cor-secundaria: #0058ec; /* Azul escuro do degradê (links e botões) */
-  --cor-destaque: #008ff7; /* Azul claro do degradê (decorativo) */
-  --cor-fundo: #ffffff;
-  --cor-fundo-alt: #f8fafc;
-  --cor-texto: #334155;
-  --cor-texto-secundario: #64748b;
+  /* Paleta de Cores baseada no Logo (touro: preto, vermelho, marfim) */
+  --cor-primaria: #0b0b0d; /* Preto do capacete (rodapé, hero) */
+  --cor-secundaria: #f0222b; /* Vermelho vivo dos olhos (links e botões) */
+  --cor-destaque: #ff4040; /* Vermelho claro (decorativo) */
+  --cor-vermelho-escuro: #b00010; /* Vermelho escuro (hover sobre marfim) */
+  --cor-marfim: #efe6cf; /* Marfim dos chifres (cabeçalho) */
+  --cor-titulo: #f5efdf; /* Títulos */
+  --cor-fundo: #121214;
+  --cor-fundo-alt: #1a1a1e;
+  --cor-texto: #e8dcc0;
+  --cor-texto-secundario: #a8a08c;
   --cor-texto-invertido: #ffffff;
-  --cor-texto-invertido-suave: #cbd5e1;
-  --cor-borda: #e2e8f0;
-  
+  --cor-texto-invertido-suave: #d6cdb4;
+  --cor-borda: #3a3a3f; /* Cinza metálico da armadura */
+
   /* Variável para o Hero */
-  --cor-hero-fim: #00224d;
+  --cor-hero-fim: #4a0508;
 
   /* Degradês Globais */
   --degrade-marca: linear-gradient(
@@ -29,8 +32,8 @@
 
   /* Variáveis Estruturais */
   --borda-raio: 8px;
-  --sombra-cartao: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-  --sombra-cartao-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --sombra-cartao: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --sombra-cartao-hover: 0 10px 15px -3px rgba(240, 34, 43, 0.25);
   --espacamento-secao: 4rem;
 }
 
@@ -56,7 +59,7 @@ main {
 }
 
 h1, h2, h3 {
-  color: var(--cor-primaria);
+  color: var(--cor-titulo);
   line-height: 1.2;
   margin-bottom: 1rem;
 }
@@ -102,6 +105,6 @@ a:hover {
 }
 
 .btn:hover {
-  background-color: var(--cor-primaria);
+  background-color: var(--cor-vermelho-escuro);
   text-decoration: none;
 }
