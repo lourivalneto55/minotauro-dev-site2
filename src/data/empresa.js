@@ -61,7 +61,7 @@ export const empresa = {
       cargo: "Diretor de Tecnologia (CTO)",
       foto: "/images/will.png",
       alt: "Foto de Will Lan",
-      descricao: "Cria a arquitetura dos sistemas, escolhe as melhores tecnologias e garantindo a estabilidade."
+      descricao: "Cria a arquitetura dos sistemas, escolhe as melhores tecnologias e garante a estabilidade."
     }
   ]
 };
