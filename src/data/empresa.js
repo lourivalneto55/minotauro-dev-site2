@@ -54,7 +54,14 @@ export const empresa = {
       cargo: "Designer UI/UX e Desenvolvedor Front-End",
       foto: "/images/lourival.jpeg",
       alt: "Foto de Lourival Campelo",
-      descricao: "Responsável por estruturar e proteger os bancos de dados dos clientes."
+      descricao: "Projeta interfaces intuitivas e modernas, garantindo uma navegação simples."
+    },
+    {
+      nome: "Will Lan Dafoe",
+      cargo: "Diretor de Tecnologia (CTO)",
+      foto: "/images/will.png",
+      alt: "Foto de Will Lan",
+      descricao: "Cria a arquitetura dos sistemas, escolhe as melhores tecnologias e garantindo a estabilidade."
     }
   ]
 };
