@@ -8,6 +8,16 @@ import { empresa } from '../data/empresa.js';
 	titulo="Início" 
 	descricao={`Bem-vindo à ${empresa.nome}. ${empresa.slogan}`}
 >
+
+	<!-- NOVA SEÇÃO: FACHADA -->
+		<section class="fachada">
+		<img
+			src="/images/fachada.png"
+			alt="Fachada da Minotauro Dev ao entardecer, com letreiro luminoso vermelho e preto"
+			class="fachada-img"
+		/>
+	</section>
+
 	<section class="hero">
 		<div class="container">
 			<h1>{empresa.slogan}</h1>
@@ -15,6 +25,7 @@ import { empresa } from '../data/empresa.js';
 			<a href="/contato" class="btn">Fale Conosco</a>
 		</div>
 	</section>
+	
 
 	<section class="publico secao secao-alt">
 		<div class="container">
@@ -56,5 +67,19 @@ import { empresa } from '../data/empresa.js';
 		margin-bottom: 0;
 		font-size: 1.125rem;
 		color: var(--cor-texto-secundario);
+	}
+		.fachada {
+		padding: 1.5rem 1rem;
+	}
+
+		.fachada-img {
+		width: 100%;
+		max-width: 1100px;
+		height: auto;
+		display: block;
+		margin: 0 auto;
+		border-radius: var(--borda-raio);
+		border: 1px solid var(--cor-borda);
+		box-shadow: 0 10px 25px -5px rgba(240, 34, 43, 0.3);
 	}
 </style>
