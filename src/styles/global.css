@@ -4,7 +4,7 @@
   --cor-primaria: #0b0b0d; /* Preto do capacete (rodapé, hero) */
   --cor-secundaria: #f0222b; /* Vermelho vivo dos olhos (links e botões) */
   --cor-destaque: #ff4040; /* Vermelho claro (decorativo) */
-  --cor-vermelho-escuro: #b00010; /* Vermelho escuro (hover sobre marfim) */
+  --cor-vermelho-escuro: #ffffff; /* Vermelho escuro (hover sobre marfim) */
   --cor-marfim: #efe6cf; /* Marfim dos chifres (cabeçalho) */
   --cor-titulo: #f5efdf; /* Títulos */
   --cor-fundo: #121214;
@@ -12,8 +12,10 @@
   --cor-texto: #e8dcc0;
   --cor-texto-secundario: #a8a08c;
   --cor-texto-invertido: #ffffff;
-  --cor-texto-invertido-suave: #d6cdb4;
+  --cor-texto-invertido-suave: #ffffff;
+  --cor-texto-invertido-botão:#ff4040;
   --cor-borda: #3a3a3f; /* Cinza metálico da armadura */
+  --cor-borda-meio: #fcfcff;
 
   /* Variável para o Hero */
   --cor-hero-fim: #4a0508;
@@ -31,8 +33,8 @@
   );
 
   /* Variáveis Estruturais */
-  --borda-raio: 8px;
-  --sombra-cartao: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --borda-raio: 8px ;
+  --sombra-cartao: 0 4px 6px -1px rgba(255, 253, 253, 0.4);
   --sombra-cartao-hover: 0 10px 15px -3px rgba(240, 34, 43, 0.25);
   --espacamento-secao: 4rem;
 }
@@ -95,7 +97,7 @@ a:hover {
 
 .btn {
   display: inline-block;
-  background-color: var(--cor-secundaria);
+  background-color: var(--cor-texto-invertido-botão);
   color: var(--cor-texto-invertido);
   padding: 0.75rem 1.5rem;
   border-radius: var(--borda-raio);
@@ -106,5 +108,6 @@ a:hover {
 
 .btn:hover {
   background-color: var(--cor-vermelho-escuro);
-  text-decoration: none;
+  color: var(--cor-texto-invertido-botão);
+  text-decoration: var(--cor-texto-invertido-botão);
 }
